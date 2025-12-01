@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Haz clic aquí</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background-color: #f0f8ff;
+      text-align: center;
+    }
+
+    .container {
+      display: none;
+      padding: 30px;
+      background-color: #ffebcd;
+      border-radius: 15px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      transition: transform 0.5s ease;
+    }
+
+    .button {
+      font-size: 20px;
+      color: white;
+      background-color: #ff69b4;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .button:hover {
+      background-color: #ff1493;
+    }
+
+    .love-message {
+      font-size: 30px;
+      color: #ff69b4;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <div>
+    <button class="button" onclick="showMessage()">Haz clic aquí amor</button>
+  </div>
+
+  <div id="messageContainer" class="container">
+    <p class="love-message">Te quiero 💗</p>
+  </div>
+
+  <script>
+    function showMessage() {
+      document.querySelector('#messageContainer').style.display = 'block';
+      document.querySelector('.button').style.display = 'none';
+    }
+  </script>
+
+</body>
+</html>
